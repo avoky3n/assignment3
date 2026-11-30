@@ -64,7 +64,7 @@ router.post('/add', async(req,res,next) => {
     }
     catch(err){
         console.log(err)
-        res.render('Logs/list', {
+        res.render('logs/list', {
             title: 'Car Logbook',
             loglist: [],
             error:'Error on Server'
@@ -78,7 +78,7 @@ router.get('/edit/:id', async(req,res,next) => {
     try{
         const id = req.params.id;
         const logToEdit = await Log.findById(id);
-        res.render('Logs/edit', {
+        res.render('logs/edit', {
             title: 'Edit Log',
             Log: logToEdit
         })   
@@ -110,7 +110,7 @@ router.post('/edit/:id', async(req,res,next) => {
 
     }
     catch(err){
-        res.render('Logs/list', {
+        res.render('logs/list', {
             title: 'Car Logbook',
             loglist: [],
             error:'Error on Server'
@@ -127,7 +127,7 @@ router.get('/delete/:id', async(req,res,next) => {
     
     }
     catch(err){
-        res.render('Logs/list', {
+        res.render('logs/list', {
             title: 'Car Logbook',
             loglist: [],
             error:'Error on Server'
