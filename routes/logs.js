@@ -8,7 +8,7 @@ let Log = require('../models/log')
 router.get('/',async(req,res,next) => {
     try{
         const loglist = await Log.find();
-        res.render('Logs/list', {
+        res.render('logs/list', {
             title:'Car Logs',
             loglist:loglist
 
@@ -17,7 +17,7 @@ router.get('/',async(req,res,next) => {
     }
     catch(err){
         console.log(err)
-        res.render('Logs/list', {
+        res.render('logs/list', {
             title: 'Car Logbook',
             loglist: [],
             error:'Error on Server'
@@ -30,14 +30,14 @@ router.get('/',async(req,res,next) => {
 /* Get operation */
 router.get('/add', async(req,res,next) => {
     try{
-        res.render('Logs/add', {
+        res.render('logs/add', {
             title: 'Add Log Entry'
         })
 
     }
     catch(err){
         console.log(err)
-        res.render('Logs/list', {
+        res.render('logs/list', {
             title: 'Car Logbook',
             loglist: [],
             error:'Error on Server'
