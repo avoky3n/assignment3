@@ -1,0 +1,56 @@
+<%- include ../partials/header.ejs %>
+<%- include ../partials/main_nav.ejs %>
+
+<div class="container">
+    <div class="row">
+        <div class="offest-md-3 col-md-6">
+            <h1><%= title %></h1>
+            <form class="form" method="post">
+                <div class="form-group mb-3">
+                    <label for="vehicleTextField">Vehicle Name</label>
+                    <input type="text" class="form-control" id="vehicleTextField"
+                    placeholder="Enter the Vehicle Name"
+                    name="vehicle" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="entryTextField">Entry</label>
+                    <input type="text" class="form-control" id="entryTextField"
+                    placeholder="Enter the entry (Gas Fillup, Repair, Tire Change etc..)"
+                    name="entry" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="dateTextField">date</label>
+                    <input type="text" class="form-control" id="dateTextField"
+                    placeholder="Enter the date"
+                    name="date" required>
+                </div>               
+                <div class="form-group mb-3">
+                    <label for="odometerTextField">Odometer</label>
+                    <input type="text" class="form-control" id="odometerTextField"
+                    placeholder="Enter the Number on the Odometer"
+                    name="odometer" required>
+                </div>
+                <div class="form-group mb-3 ">
+                    <label for="costTextField">Cost</label>
+                    <input type="text" class="form-control" id="costTextField"
+                    placeholder="Enter Cost for the Entry"
+                    name="cost" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="notesTextField">Notes</label>
+                    <input type="text" class="form-control" id="notesTextField"
+                    placeholder="Notes on Entry"
+                    name="notes" required>
+                </div>
+                <br>
+                <button class="btn btn-primary" type="submit">
+                    Submit
+                </button>
+                <a href="/logs" class="btn btn-warning">
+                    Cancel
+                </a>
+            </form>
+        </div>
+    </div>
+</div>
+<%- include ../partials/footer.ejs %>
